@@ -82,7 +82,6 @@
 
 ----------
 
-
 ### 2025-12-10
 https://pubmed.ncbi.nlm.nih.gov/41372160/
 Nat Commun
@@ -91,7 +90,6 @@ Differential gut transmission of IncP plasmid clades involving hypervirulent Kle
 Melvin Yong 1, Wen Wen Low 1, Swapnil Mishra 2, Galain Williams 3, Steven Mileto 3, Carey Lim 1, Channe Chwa 1, Guodong Oo 1, Guoxiang Cheam 1, Yahua Chen 1, Hao Chung The 2 4, Thanh Duy Pham 4, Dena Lyras 3, Yunn-Hwen Gan 5
 https://www.nature.com/articles/s41467-025-66413-4
 https://pmc.ncbi.nlm.nih.gov/articles/PMC12728208/
-
 
 ### 2025-11-18
 https://pubmed.ncbi.nlm.nih.gov/41332546/
@@ -102,6 +100,20 @@ David Sneddon 1 2 3 4, Clinton A Elg 1 2 3, Jack Sullivan 1 2 3, Eva M Top 1 2 3
 https://www.biorxiv.org/content/10.1101/2025.08.13.669769v2
 https://www.biorxiv.org/content/10.1101/2025.08.13.669769v2.full.pdf
 
+### 2025-09-09
+https://pubmed.ncbi.nlm.nih.gov/40924464/
+Microb Genom
+. 2025 Sep;11(9). doi: 10.1099/mgen.0.001491.
+Enhancing plasmid typing with MOB-typer: resolving IncP and other incompatibility group misclassifications in Pseudomonas
+Masato Suzuki 1, Haruo Suzuki 2, Yosuke Nishimura 3, Hideaki Nojiri 4, Masaki Shintani 5 6 7
+https://www.microbiologyresearch.org/content/journal/mgen/10.1099/mgen.0.001491
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12452181/
+
+https://www.green.shizuoka.ac.jp/information/3103/
+【論文】新谷教授の論文がMicrobial Genomicsに掲載　2025/Sep — 静岡大学グリーン科学技術研究所
+
+https://www.usaco.co.jp/article/detail.html?itemid=2599
+シュードモナス属菌におけるプラスミド分類の現状と課題 ｜国内研究者論文詳細 | 学術情報・論文作成支援【ユサコ株式会社】
 
 ### 2025-08-16
 https://pubmed.ncbi.nlm.nih.gov/40825471/
@@ -112,6 +124,16 @@ Haruo Suzuki 1, Kazuki Moriguchi 2, Masaki Shintani 3, Masato Suzuki 4, Hideaki 
 https://www.sciencedirect.com/science/article/pii/S0147619X25000149
 Data availability
 https://doi.org/10.6084/m9.figshare.29662958
+
+### 2025-04-01
+https://pubmed.ncbi.nlm.nih.gov/40138356/
+Mol Biol Evol
+. 2025 Apr 1;42(4):msaf062. doi: 10.1093/molbev/msaf062.
+Evolution of a Plasmid Regulatory Circuit Ameliorates Plasmid Fitness Cost
+Clinton A Elg 1 2 3, Erin Mack 2 3, Michael Rolfsmeier 3, Thomas C McLean 4, David Sneddon 1 2 3, Olivia Kosterlitz 2 3 5, Elizabeth Soderling 3, Solana Narum 3, Paul A Rowley 3, Jack Sullivan 1 2 3, Christopher M Thomas 6, Eva M Top 1 2 3
+https://academic.oup.com/mbe/article/42/4/msaf062/8095365?login=false
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11997246/
+ IncP-1β plasmid pBP136 from a clinical Bordetella pertussis isolate
 
 
 ----------
@@ -3152,6 +3174,15 @@ https://academic.oup.com/femsle/article/266/2/250/565715
 ### 2006-12
 ### pBP136
 IncP-1beta1
+
+https://www.ncbi.nlm.nih.gov/nuccore/NC_008459
+```
+LOCUS       NC_008459              41268 bp    DNA     circular CON 05-JUN-2025
+DEFINITION  Bordetella pertussis plasmid pBP136, complete sequence.
+
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            AB237782.1.
+```
 
 https://www.ncbi.nlm.nih.gov/nuccore/AB237782
 ```
