@@ -55,6 +55,10 @@
 - [RK2](#rk2) IncP-1alpha
 - [](#)
 - [non-IncP1](#non-IncP1)
+[](#)
+[IncP-6](#)
+[IncP-7](#)
+[](#)
 [IncA](#)
 [IncC](#)
 [IncF](#)
@@ -80,7 +84,30 @@
 
 ----------
 
+
+### 2017-05
+https://www.plasmidbiologysociety.org/plasmid-annotation/
+https://pubmed.ncbi.nlm.nih.gov/28365184/
+Review Plasmid
+. 2017 May:91:61-67. doi: 10.1016/j.plasmid.2017.03.006. Epub 2017 Mar 30.
+Annotation of plasmid genes
+Christopher M Thomas 1, Nicholas R Thomson 2, Ana M Cerdeño-Tárraga 2, Celeste J Brown 3, Eva M Top 3, Laura S Frost 4
+https://www.sciencedirect.com/science/article/pii/S0147619X16301135?via%3Dihub
+https://search.lib.keio.ac.jp/permalink/81SOKEI_KEIO/10luq08/cdi_crossref_citationtrail_10_1016_j_plasmid_2017_03_006
+Elsevier ScienceDirect Journals Complete
+1-s2.0-S0147619X16301135-main.pdf
+
+Similarly, many plasmid gene products are too well known to change their names at this late date. For instance, new IncP plasmids should maintain the IncP-specific gene names such as trf (trans-acting replication function), kor (kil over-ride for genes that turned out to encode DNA binding proteins that repress transcription) and kla/klc/kle (Kil locus A, C and E) that are in common usage (see BN000925and U67194). It also makes sense that new plasmids that are closely related to these paradigms should be annotated using the same set of gene names, for instance tra and trb for the transfer genes of IncP plasmids. On the other hand, it might not be appropriate to use KorA as the name for a close homolog of KorA unless it is known to regulate a kil gene (a gene that is unclonable due to a bacteriostatic or bactericidal effect if unregulated). Thus we recommend that gene names reflect gene function as much as possible and we definitely recommend against plasmids being annotated using a mixture of names based on the top BLAST hits.
+
+Below is a discussion of these main concepts.
+
+3.2. Replication functions
+
+An important exception is TrfA (already referred to above, its name being derived from trans-acting replication function when its role was not clear), the replication protein of plasmids belonging to E. coli plasmid incompatibility group IncP (Pseudomonas plasmid incompatibility group IncP-1) (Pansegrau et al., 1994). Because of its historical significance, new replication proteins related to TrfA should also be named TrfA. However, it should be noted that a BLAST search with such a protein will identify many homologues that are called Transcriptional Regulator rather than Replication Initiation Protein, illustrating the way in which misinformation about the true function of a protein can be propagated. Homology in this class of proteins is usually based on the type of DNA binding domain within the protein, a useful first step that overlooks its true function. The interested investigator needs to manually identify the hallmarks of a replication region (rep, ori and possibly nearby par genes) before assigning the name Rep and the proposed function of replication initiator protein.
+
+
 ----------
+
 
 ### 2025-12-10
 https://pubmed.ncbi.nlm.nih.gov/41372160/
@@ -4547,9 +4574,63 @@ DEFINITION  P.syringae pPS10 plasmid DNA for basic replicon.
 ## non-IncP1
 
 Reconsidering plasmid maintenance factors for computational plasmid design - ScienceDirect
+
 https://www.sciencedirect.com/science/article/pii/S2001037018301685#t0005
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6312765/table/t0005/?report=objectonly
 Table 1. Lists of plasmids in different incompatibility groups.
+
+----------
+
+## 
+
+
+## 
+
+### IncP-6
+
+https://www.ncbi.nlm.nih.gov/nuccore/AJ877225
+```
+Pseudomonas aeruginosa plasmid Rms149
+LOCUS       AJ877225               57121 bp    DNA     circular BCT 26-JUL-2016
+
+     CDS             complement(54559..55920)
+                     /gene="repA"
+                     /note="Has similarity to several replication proteins.
+                     IncU plasmid pFBAOT6 (accession CR376602.1) has a gene
+                     with 71% peptide identity"
+
+                     /product="RepA replication protein"
+                     /protein_id="CAI46990.1"
+                     /db_xref="UniProtKB/TrEMBL:Q4W1Q7"
+
+```
+
+### IncP-7
+
+
+https://www.ncbi.nlm.nih.gov/nuccore/AB088420
+```
+Pseudomonas resinovorans plasmid pCAR1 DNA, complete sequence
+LOCUS       AB088420              199035 bp    DNA     circular BCT 21-MAR-2022
+
+     CDS             complement(69241..70107)
+                     /gene="repA"
+                     /inference="non-experimental evidence, no additional
+                     details recorded"
+                     /note="putative replication initiator protein"
+
+                     /product="replication initiator protein"
+                     /protein_id="BAC41582.1"
+
+```
+
+
+
+
+###
+
+
+----------
 
 ### IncA
 ### IncC
