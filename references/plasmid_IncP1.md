@@ -3734,8 +3734,9 @@ IncP-1beta1
 
 https://www.ncbi.nlm.nih.gov/nuccore/U67194
 ```
+Enterobacter aerogenes plasmid R751, complete sequence
+
 LOCUS       EAU67194               53423 bp    DNA     circular BCT 06-APR-2020
-DEFINITION  Enterobacter aerogenes plasmid R751, complete sequence.
 
   ORGANISM  Klebsiella aerogenes
             Bacteria; Pseudomonadota; Gammaproteobacteria; Enterobacterales;
@@ -3827,9 +3828,9 @@ DEFINITION  Pseudomonas aeruginosa plasmid Birmingham IncP-alpha, complete
 
 https://www.ncbi.nlm.nih.gov/nuccore/BN000925
 ```
+TPA_exp: Birmingham IncP-alpha plasmid, complete sequence, isolate RK2
+
 LOCUS       BN000925               60096 bp    DNA     circular BCT 23-OCT-2008
-DEFINITION  TPA_exp: Birmingham IncP-alpha plasmid, complete sequence, isolate
-            RK2.
 
   ORGANISM  Birmingham IncP-alpha plasmid
             other sequences; plasmids.
