@@ -1634,11 +1634,13 @@ DEFINITION  Aeromonas caviae KAM329 plasmid pKAM329_2 DNA, complete sequence.
 
 ----------
 ### pXOOYN24
+CP018090 pXOOYN24 | pseudoTraH noTraI
+
 https://www.ncbi.nlm.nih.gov/nuccore/CP018090
 ```
+Xanthomonas oryzae pv. oryzae strain YN24 plasmid pXOOYN24, complete sequence
+
 LOCUS       CP018090               40857 bp    DNA     circular BCT 10-DEC-2018
-DEFINITION  Xanthomonas oryzae pv. oryzae strain YN24 plasmid pXOOYN24,
-            complete sequence.
 
   ORGANISM  Xanthomonas oryzae pv. oryzae
             Bacteria; Proteobacteria; Gammaproteobacteria; Xanthomonadales;
@@ -1647,13 +1649,40 @@ DEFINITION  Xanthomonas oryzae pv. oryzae strain YN24 plasmid pXOOYN24,
                      /country="China: Yunan"
                      /collection_date="2003"
 
+     CDS             complement(1982..2335)
+                     /product="conjugal transfer protein TraJ"
+                     /protein_id="AZK89853.1"
+
+
      CDS             complement(15506..16555)
                      /product="TrfA protein"
                      /protein_id="AZK89864.1"
 
+
+     CDS             complement(37883..38422)
+                     /product="conjugative transfer signal peptidase TraF"
+                     /protein_id="AZK89882.1"
+
+     CDS             complement(38419..40356)
+                     /product="conjugal transfer protein TraG"
+                     /protein_id="AZK89883.1"
+
      CDS             complement(40646..40846)
+                     /locus_tag="BO993_24160"
+                     /inference="EXISTENCE: similar to AA
+                     sequence:SwissProt:Q00190.2"
+                     /note="incomplete; partial on complete genome; missing
+                     start; Derived by automated computational analysis using
+                     gene prediction method: Protein Homology."
                      /pseudo
+                     /product="hypothetical protein"
+ORIGIN      
+
 ```
+
+https://www.uniprot.org/uniprotkb/Q00190/entry
+TRAH4_ECOLX
+Protein TraH
 
 ----------
 ### pL21564-1
@@ -2030,10 +2059,13 @@ DEFINITION  Salmonella enterica subsp. enterica strain CFSA664 plasmid
 
 ----------
 ### 2018-08_Xu
-### IncP  MH043623 pGDZJ002–1 / pGDZJ002-1 | fission_loci TrbG
-### IncX4 MH043624 pGDZJ003–1 / pGDZJ003-1-MCR-1
-### IncP  MH043625 pGDZJ003–2 / pGDZJ003-1-MCR-3 | fission_loci TraI TraL
-### IncP  MH043626 pGDZJ004
+### pGDZJ002–1
+### pGDZJ003–2
+### pGDZJ004
+- IncP  MH043623 pGDZJ002–1 / pGDZJ002-1 | fission_loci TrbG
+- IncX4 MH043624 pGDZJ003–1 / pGDZJ003-1-MCR-1
+- IncP  MH043625 pGDZJ003–2 / pGDZJ003-1-MCR-3 | fission_loci TraI TraL
+- IncP  MH043626 pGDZJ004
 
 https://pubmed.ncbi.nlm.nih.gov/30061009/
 EBioMedicine
@@ -2174,7 +2206,8 @@ LOCUS       MH043626               50519 bp    DNA     circular BCT 06-APR-2020
 
 ----------
 ### 2018-06-01_Li
-### MF489760 pMCR3_WCHEC-LL123
+### pMCR3_WCHEC-LL123
+MF489760 pMCR3_WCHEC-LL123
 
 https://pubmed.ncbi.nlm.nih.gov/29462314/
 J Antimicrob Chemother
@@ -2211,7 +2244,8 @@ LOCUS       MF489760               52208 bp    DNA     circular BCT 27-NOV-2017
 
 ----------
 ### 2018-05-25_Xiang
-### MG552133 pECSC102
+### pECSC102
+MG552133 pECSC102
 
 https://pubmed.ncbi.nlm.nih.gov/29760138/
 Antimicrob Agents Chemother
@@ -2263,7 +2297,8 @@ LOCUS       MG552133               60744 bp    DNA     circular BCT 06-APR-2020
 
 ----------
 ### 2017-10-25_Zhao
-### KY463452 pMCR_WCHEC1622
+### pMCR_WCHEC1622
+KY463452 pMCR_WCHEC1622
 
 https://pubmed.ncbi.nlm.nih.gov/29118748/
 Front Microbiol
@@ -2299,7 +2334,8 @@ DEFINITION  Escherichia coli strain WCHEC1622 plasmid pMCR_WCHEC1622, complete
 
 ----------
 ### 2017-01-24_Zhao
-### KX377410 pMCR_1511
+### pMCR_1511
+KX377410 pMCR_1511
 
 https://pubmed.ncbi.nlm.nih.gov/27895009/
 Antimicrob Agents Chemother
@@ -2355,14 +2391,33 @@ LOCUS       KX377410               57278 bp    DNA     circular BCT 06-APR-2020
 ```
 
 ----------
+### unnamed6
+CP035638 unnamed6 | join(TraI
 
-### pHNFP671
+https://www.ncbi.nlm.nih.gov/nuccore/CP035638
+```
+Enterobacter cloacae strain EN3600 plasmid unnamed6, complete sequence
+
+LOCUS       CP035638               63601 bp    DNA     circular BCT 09-FEB-2019
+
+     CDS             join(63221..63601,1..2229)
+                     /product="conjugal transfer protein TraI"
+                     /protein_id="QBB08672.1"
+
+     CDS             33303..34181
+                     /product="TrfA protein"
+                     /protein_id="QBB08745.1"
+
+```
+
+----------
+
+### KP324830 pHNFP671
 
 https://www.ncbi.nlm.nih.gov/nuccore/KP324830
 ```
 LOCUS       KP324830               82807 bp    DNA     circular BCT 06-APR-2020
 DEFINITION  Escherichia coli isolate FP671 plasmid pHNFP671, complete sequence.
-
 
   AUTHORS   Liu,X.-Q., Liu,J.-H. and Zeng,Z.-l.
   TITLE     Detection a broad host range IncP plasmid carrying cfr gene from
@@ -2387,8 +2442,9 @@ DEFINITION  Escherichia coli isolate FP671 plasmid pHNFP671, complete sequence.
 ```
 
 ----------
-### Li_2015-01
+### 2015-01_Li
 ### pHS102707
+KF701335 pHS102707 | duplicated_loci klcA
 
 https://pubmed.ncbi.nlm.nih.gov/25367902/
 Antimicrob Agents Chemother
@@ -2399,9 +2455,6 @@ https://aac.asm.org/content/59/1/338.long
 https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC4291370/
 The complete sequence of pHS102707 showed that this plasmid belongs to the P11 subfamily (IncP1) and has a replication gene, several plasmid-stable genes, an intact type IV secretion system gene cluster, and a composite transposon Tn1721-Tn3 that harbored blaKPC-2. Interestingly, a composite IS26 transposon carrying fosA3 was inserted in the Tn1721-tnpA gene in pHS102707 and pHS112625, leading to the disruption of Tn1721-tnpA and the deletion of Tn1721-tnpR. However, only IS26 with a truncated Tn21-tnpR was inserted in pHS092839 at the same position. To our knowledge, this is the first report of fosA3 and blaKPC-2 colocated in the same Tn1721-Tn3–like composite transposon on a novel IncP group plasmid.
 
-![](https://aac.asm.org/content/aac/59/1/338/F2.large.jpg)
-
-![](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4291370/bin/zac0011535940002.jpg)
 
 FIG 2
 (a) Schematic map of pHS102707, an IncP plasmid found in the carbapenem-resistant E. coli isolate investigated in this study. 
@@ -2413,8 +2466,7 @@ The blaKPC-2 and fosA3 genes are borne on a novel mosaic transposon.
 
 pKP048 belongs to the F family (IncF), while pHS102707, pHS092839, and pHS112625 belong to the P11 subfamily (IncP1). This suggests that a block mobilization of the complex transposon may happen among IncP1 plasmids. Interestingly, EcoRI and HindIII digestion profiles (Fig. 1c) show that the three P11 subfamily plasmids are not identical, and some differences exist.
 
-![](https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC4291370/bin/zac0011535940003.jpg)
-https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC4291370/figure/F3/
+
 FIG 3
 Comparative analysis of the blaKPC-2 and fosA3 bearing mosaic Tn1721-Tn3-derived transposons present on pHS102707. The genes are depicted as arrows according to the direction of transcription. blaKPC-2 and fosA3 are shown in black and dark gray, respectively. The inverted repeats are indicated by the variable, vertical gray bars. Regions with similar sequences are indicated in gray between the different plasmids. The asterisk indicates that the plasmid type was determined by the degenerate primer MOB typing (DPMT) method (25).
 
@@ -2422,9 +2474,9 @@ Nucleotide sequence accession numbers. The complete sequences of the plasmid pHS
 
 https://www.ncbi.nlm.nih.gov/nuccore/KF701335
 ```
+Escherichia coli strain HS102707 plasmid pHS102707, complete sequence
+
 LOCUS       KF701335               69453 bp    DNA     circular BCT 06-APR-2020
-DEFINITION  Escherichia coli strain HS102707 plasmid pHS102707, complete
-            sequence.
 
      CDS             complement(6801..7268)
                      /gene="klcA"
@@ -3282,10 +3334,12 @@ Plasmid pBP136 from Bordetella pertussis represents an ancestral form of IncP-1b
 Kazunari Kamachi 1, Masahiro Sota 2, Yuji Tamai 3, Noriyo Nagata 4, Toshifumi Konda 1, Toshiro Inoue 3, Eva M Top 2, Yoshichika Arakawa 1
 https://www.microbiologyresearch.org/content/journal/micro/10.1099/mic.0.29056-0#tab2
 
+----------
+### 2006-09_Haines
 ### pQKH54
+AM157767 pQKH54 | join(TraM
 IncP-1gamma
 
-2006-09_Haines
 https://pubmed.ncbi.nlm.nih.gov/16946264/
 Microbiology (Reading)
 . 2006 Sep;152(Pt 9):2689-2701. doi: 10.1099/mic.0.28941-0.
@@ -3331,7 +3385,15 @@ pQKH54	bde	ABCDE	−	+/+	−/−	−	100/10−5/10−2**	aBG
 https://www.ncbi.nlm.nih.gov/nuccore/AM157767
 ```
 Uncultured bacterium IncP-1gamma plasmid QKH54 complete genome
+
 LOCUS       AM157767               69966 bp    DNA     circular ENV 26-JUL-2016
+
+
+     CDS             join(69634..69966,1..102)
+                     /gene="traM"
+                     /operon="traKLM"
+                     /product="TraM protein"
+                     /protein_id="CAJ43281.1"
 
      protein_bind    8892..8906
                      /note="iteron"
@@ -3354,12 +3416,21 @@ LOCUS       AM157767               69966 bp    DNA     circular ENV 26-JUL-2016
                      /product="TraI DNA relaxase"
                      /protein_id="CAJ43356.1"
 
+     CDS             68897..69622
+                     /gene="traL"
+                     /operon="traKLM"
+                     /product="TraL protein"
+                     /protein_id="CAJ43361.1"
+                     /db_xref="InterPro:IPR002586"
+                     /db_xref="UniProtKB/TrEMBL:Q1H9W4"
+
 ```
 
+----------
+### 2006-07_Harada
 ### pA1
-IncP-1beta2
+IncP-1beta2 AB231906 pA1 | duplicated_loci klcA
 
-2006-07_Harada
 https://pubmed.ncbi.nlm.nih.gov/16445980/
 Plasmid
 . 2006 Jul;56(1):11-23. doi: 10.1016/j.plasmid.2005.12.002. Epub 2006 Jan 30.
