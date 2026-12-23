@@ -82,8 +82,8 @@
 - [tfd](#tfd) 2,4-D
 - [](#)
 
-----------
 
+----------
 
 ### 2017-05
 https://www.plasmidbiologysociety.org/plasmid-annotation/
@@ -2029,9 +2029,11 @@ DEFINITION  Salmonella enterica subsp. enterica strain CFSA664 plasmid
 ```
 
 ----------
-### Xu_2018-08
-### pGDZJ002-1
-### pGDZJ003–2
+### 2018-08_Xu
+### IncP  MH043623 pGDZJ002–1 / pGDZJ002-1 | fission_loci TrbG
+### IncX4 MH043624 pGDZJ003–1 / pGDZJ003-1-MCR-1
+### IncP  MH043625 pGDZJ003–2 / pGDZJ003-1-MCR-3 | fission_loci TraI TraL
+### IncP  MH043626 pGDZJ004
 
 https://pubmed.ncbi.nlm.nih.gov/30061009/
 EBioMedicine
@@ -2039,24 +2041,50 @@ EBioMedicine
 Spread of MCR-3 Colistin Resistance in China: An Epidemiological, Genomic and Mechanistic Study
 Yongchang Xu 1, Lan-Lan Zhong 2, Swaminath Srinivas 3, Jian Sun 4, Man Huang 1, David L Paterson 5, Sheng Lei 1, Jingxia Lin 1, Xin Li 6, Zichen Tang 7, Siyuan Feng 2, Cong Shen 2, Guo-Bao Tian 8, Youjun Feng 9
 https://www.thelancet.com/journals/ebiom/article/PIIS2352-3964(18)30270-6/fulltext
-https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC6116419/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6116419/
 
 3.2. Comparative Genomics of mcr-3-Harboring Plasmids
 We succeeded in sequencing of MCR-3-producing plasmids pGDZJ002-1, pGDZJ003–2 and pGDZJ004 from GDZJ002, GDZJ003 and GDZJ004, respectively, and mcr-1-encoding plasmid pGDZJ003-1 from the GDZJ003. Of the two plasmids isolated from GDZJ003, whole genome sequencing shows that plasmid pGDZJ003–2 is a 50,537 kb plasmid that contains 73 ORFs including the mcr-3.7 gene. MCR-3.7 has 18 amino acid substitutions when compared to MCR-3. This IncP-type plasmid is also seen to possess the tra and trb conjugative regions, portioning modules par, replication initiator trfA, host-lethal protein encoding genes klc and their regulators kor and a toxin-antitoxin system higA-B (Fig. 2B). It shows very high sequence identity to another IncP-type mcr-3.7-bearing plasmid pMCR3_WCHEC-LL123 [54] (Accession no.: MF489760) isolated from human isolates of E. coli. However, unlike pMCR3_WCHEC-LL123, pGDZJ003–2 is missing the insertion sequence IS1294 (Fig. 2C) and does not have additional antibiotic resistance genes like blaTEM (conferring ampicillin resistance). When compared to another IncP type mcr-1-carrying plasmid, pMCR_1511 [93], pGDZJ003–2 also lacks the transposition unit of mcr-1 (ISApl1-mcr-1-hp) on pMCR_1511 (Fig. 2D). The other plasmid from GDZJ003 is pGDZJ003-1 which harbors the mcr-1 gene and is 33,522 kb in length with a GC content of 42%. This plasmid contains 43 predicted ORFs, with 17 associated with formation of the type IV pilus (Fig. 2A). Comparative analysis shows that its backbone is very closely related to two narrow-host-range IncX4-type plasmids [94] pSH146-32 (Accession no.: JX258655) and the mcr-1-harboring plasmid pCSZ4 [95] (Accession no.: KX711706) (Fig. 2C). Like most IncX4 plasmids, both pCSZ4 and pGDZJ003–1 are missing the ISApl1 insertion sequence in front of the mcr-1 gene.
 
-![](https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC6116419/bin/gr2.jpg)
-https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC6116419/figure/f0010/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6116419/figure/f0010/
 Fig. 2
 Comparative genomics of the plasmids carrying mcr-3 and/or mcr-1 genes.
 
 B. Schematic representation for circular genome of the mcr-3.7-harboring plasmid pGDZJ003_mcr-3.7.
 
 D. Linear genome alignment of the mcr-3-positive plasmid pGDZJ003_mcr-3.7 with the other two plasmids (pMCR3_WCHEC-LL123 and pMCR_1511).
+```
+MF489760 pMCR3_WCHEC-LL123
+MH043625 pGDZJ003–2 / pGDZJ003-1-MCR-3 | fission_loci TraI TraL
+KX377410 pMCR_1511
+```
 
-Similarly, genome sequences for two other mcr-3-carrying plasmids, pGDZJ002-1 (50,818 kb; Fig. S2) and pGDZJ004 (50,519 kb; Fig. S3) were obtained. Both plasmids have a GC content of 47% and contain similar elements for replication, conjugation, and partitioning (Figs S2 and S3). Colinear genome analysis of pGDZJ003–2 and pMCR3_WCHEC-LL123 shows that they possess similar genetic arrangements (Fig. S4) and belong to the IncP family of plasmids. 
+Similarly, genome sequences for two other mcr-3-carrying plasmids, pGDZJ002-1 (50,818 kb; Fig. S2) and pGDZJ004 (50,519 kb; Fig. S3) were obtained. Both plasmids have a GC content of 47% and contain similar elements for replication, conjugation, and partitioning (Figs S2 and S3). Colinear genome analysis of pGDZJ003–2 and pMCR3_WCHEC-LL123 shows that they possess similar genetic arrangements (Fig. S4) and belong to the IncP family of plasmids. Except for little bite of SNPs and deletions of short fragments, both pGDZJ002–1 and pGDZJ004 carry the mcr-3 gene within the same context as pGDZJ003–2 and pMCR3_WCHEC-LL123, which carry the mcr-3 variant, mcr-3.7 instead. However, unlike pMCR3_WCHEC-LL123, the other 3 plasmids do not contain IS1294 (Fig. S4). Together, these plasmids are additive members of the mcr-1-carrying (pGDZJ003-1) and mcr-3-carrying family of plasmids (pGDZJ002-1, pGDZJ003–2 and pGDZJ004). 
+
 
 2.7. Sequence Data
 GenBank accession numbers of new plasmids with full genome sequences are listed as follow: MH043623 for pGDZJ002–1; MH043624 for pGDZJ003–1; MH043625 for pGDZJ003–2; and MH043626 for pGDZJ004.
+
+Fig. S3.
+Genomic map of the mcr-3-harboring plasmid pGDZJ004
+
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6116419/figure/f0075/
+Fig. S4.
+Colinear genome analyses of four mcr-3-bearing plasmids.
+```
+MH043623 pGDZJ002–1 / pGDZJ002-1 | fission_loci TrbG
+MH043626 pGDZJ004
+MH043625 pGDZJ003–2 / pGDZJ003-1-MCR-3 | fission_loci TraI TraL
+```
+
+IncX4
+https://www.ncbi.nlm.nih.gov/nuccore/MH043624
+```
+Escherichia coli strain GDZJ003 plasmid pGDZJ003-1-MCR-1, complete sequence
+
+LOCUS       MH043624               33522 bp    DNA     circular BCT 06-APR-2020
+```
+
 
 https://www.ncbi.nlm.nih.gov/nuccore/MH043623
 ```
@@ -2086,8 +2114,6 @@ DEFINITION  Escherichia coli strain GDZJ002 plasmid pGDZJ002-1, complete
 
 ```
 fission_loci TrbG
-
-
 
 https://www.ncbi.nlm.nih.gov/nuccore/MH043625
 ```
@@ -2123,9 +2149,32 @@ DEFINITION  Escherichia coli strain GDZJ003 plasmid pGDZJ003-1-MCR-3, complete
 fission_loci TraI TraL
 
 
+https://www.ncbi.nlm.nih.gov/nuccore/MH043626
+```
+Escherichia coli strain GDZJ004 plasmid pGDZJ004, complete sequence
+
+LOCUS       MH043626               50519 bp    DNA     circular BCT 06-APR-2020
+
+
+
+     CDS             complement(15818..18427)
+                     /codon_start=1
+                     /transl_table=11
+                     /product="IncP-type DNA relaxase TraI"
+                     /protein_id="AWM63424.1"
+
+
+     CDS             complement(32191..33069)
+                     /codon_start=1
+                     /transl_table=11
+                     /product="TrfA"
+                     /protein_id="AWM63448.1"
+
+```
+
 ----------
-### Li_2018-06-01
-pMCR3_WCHEC-LL123
+### 2018-06-01_Li
+### MF489760 pMCR3_WCHEC-LL123
 
 https://pubmed.ncbi.nlm.nih.gov/29462314/
 J Antimicrob Chemother
@@ -2133,31 +2182,36 @@ J Antimicrob Chemother
 Occurrence of the mobile colistin resistance gene mcr-3 in Escherichia coli from household pigs in rural areas
 Jiyun Li 1, Anette Hulth 2, Lennart E Nilsson 3, Stefan Börjesson 4, Baoli Chen 5, Zhenwang Bi 5, Yang Wang 1, Stefan Schwarz 1 6, Congming Wu 1
 https://academic.oup.com/jac/article/73/6/1721/4866120
-https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC5961201/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC5961201/
+letter
+
 The largest contig (49.9 kb) of plasmid pBZ5 showed 99% nucleotide sequence identity to that in plasmid pMCR3_WCHEC-LL123 (GenBank accession no. MF489760) of human E. coli from China.12 Plasmid pBZ5 contained toxin–antitoxin systems (higB and higA) as well as conjugative elements, which can maintain mcr-3.5 in its host and facilitate the horizontal transfer of this mcr-3 variant to other bacteria.14
 
 https://www.ncbi.nlm.nih.gov/nuccore/MF489760
 ```
+Escherichia coli strain WCHEC-LL123 plasmid pMCR3_WCHEC-LL123, complete sequence
+
 LOCUS       MF489760               52208 bp    DNA     circular BCT 27-NOV-2017
-DEFINITION  Escherichia coli strain WCHEC-LL123 plasmid pMCR3_WCHEC-LL123,
+
+
+     CDS             complement(15818..18427)
+                     /gene="traI"
+                     /product="TraI"
 
      CDS             complement(33880..34758)
                      /gene="trfA"
-
                      /product="TrfA"
 
 
      CDS             49180..50805
                      /gene="mcr-3.5"
-
                      /product="phosphoethanolamine transferase MCR-3.5"
 
 ```
 
 ----------
-### 2018-05-25
-### Xiang_2018-05-25
-### pECSC102
+### 2018-05-25_Xiang
+### MG552133 pECSC102
 
 https://pubmed.ncbi.nlm.nih.gov/29760138/
 Antimicrob Agents Chemother
@@ -2165,23 +2219,27 @@ Antimicrob Agents Chemother
 Colocation of the Polymyxin Resistance Gene mcr-1 and a Variant of mcr-3 on a Plasmid in an Escherichia coli Isolate from a Chicken Farm
 Rong Xiang 1, Bi-Hui Liu 1, An-Yun Zhang 1, Chang-Wei Lei 1, Xiao-Lan Ye 1, Yan-Xian Yang 1, Yan-Peng Chen 1, Hong-Ning Wang 2
 https://journals.asm.org/doi/10.1128/AAC.00501-18
-https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC5971617/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC5971617/
 A colistin-resistant Escherichia coli isolate from a commercial poultry farm in China carried two colistin resistance genes, mcr-1 and variant of mcr-3, in an IncP plasmid.
 
 The variant of mcr-3 and the mcr-1 gene were colocated in a conjugative 60.7-kb IncP plasmid, designated pECSC102. It had a length of 60,744 bp, with 47.2% G+C content (Fig. S2). Plasmid pECSC102 aligned very well to two mcr-carrying IncP plasmids, pMCR3_WCHEC-LL123 (GenBank accession no. MF489760), found in an E. coli isolate, and pMCR_1511 (GenBank accession no. KX377410), found in a K. pneumoniae isolate (Fig. 1). 
 
-![](https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC5971617/bin/zac0061871950001.jpg)
-https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC5971617/figure/F1/
 FIG 1
 Comparison of the genetic configuration of pECSC102 with other plasmids. 
+https://pmc.ncbi.nlm.nih.gov/articles/PMC5971617/figure/F1/
+```
+MF489760 pMCR3_WCHEC-LL123
+MG552133 pECSC102
+KX377410 pMCR_1511
+```
 
 Accession number(s). The complete nucleotide sequence of the plasmid pECSC102 characterized in this study was submitted to the GenBank database and assigned accession number MG552133.
 
 https://www.ncbi.nlm.nih.gov/nuccore/MG552133
 ```
+Escherichia coli strain ECSC102 plasmid pECSC102, complete sequence
+
 LOCUS       MG552133               60744 bp    DNA     circular BCT 06-APR-2020
-DEFINITION  Escherichia coli strain ECSC102 plasmid pECSC102, complete
-            sequence.
 
      CDS             complement(30485..31363)
                      /product="TrfA"
@@ -2204,9 +2262,8 @@ DEFINITION  Escherichia coli strain ECSC102 plasmid pECSC102, complete
 ```
 
 ----------
-### 2017-10-25
-### Zhao_2017-10-25
-### pMCR_WCHEC1622
+### 2017-10-25_Zhao
+### KY463452 pMCR_WCHEC1622
 
 https://pubmed.ncbi.nlm.nih.gov/29118748/
 Front Microbiol
@@ -2214,12 +2271,11 @@ Front Microbiol
 Remarkable Diversity of Escherichia coli Carrying mcr-1 from Hospital Sewage with the Identification of Two New mcr-1 Variants
 Feifei Zhao 1 2, Yu Feng 1 2, Xiaoju Lü 1 2, Alan McNally 3, Zhiyong Zong 1 2 4
 https://www.frontiersin.org/articles/10.3389/fmicb.2017.02094/full
-https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC5660977/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC5660977/
 
 In WCHEC1622, mcr-1.1 was carried by a 49,897-bp IncP plasmid, designated pMCR_WCHEC1622, which was almost identical (100% coverage and 99% identity) to pMCR_1511 (Figure ​Figure44), an IncP plasmid recovered from K. pneumoniae in the same sewage sample (Zhao et al., 2017). Like pMCR_1511, pMCR_WCHEC1622 belongs to a new clade of IncP (Zhao et al., 2017). As IncP plasmids are broad-host-range, the carriage of mcr-1 on IncP plasmids has the potential to mediate the dissemination of mcr-1 from the Enterobacteriaceae to other bacterial species.
 
-![](https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC5660977/bin/fmicb-08-02094-g004.jpg)
-https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC5660977/figure/F4/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC5660977/figure/F4/
 FIGURE 4
 Alignment of pMCR_WCHEC1622 and closely related IncP plasmids. pMCR_1511 (Zhao et al., 2017) was used as a reference. The alignment is a pairwise BLASTn alignment performed using BRIG. pMCR_1511, pMCR_WCHEC1622, pHNFP671 (GenBank accession no. KP324830), pHS102707 (GenBank accession no. KF701335), pMCR16_P053 (GenBank accession no. KY352406), and pJJ1886_4 (GenBank accession no. CP006788) belong to a new unnamed clade of IncP plasmids (Zhao et al., 2017).
 
@@ -2242,9 +2298,8 @@ DEFINITION  Escherichia coli strain WCHEC1622 plasmid pMCR_WCHEC1622, complete
 ```
 
 ----------
-### 2017-01-24
-### Zhao_2017-01-24
-### pMCR_1511
+### 2017-01-24_Zhao
+### KX377410 pMCR_1511
 
 https://pubmed.ncbi.nlm.nih.gov/27895009/
 Antimicrob Agents Chemother
@@ -2252,7 +2307,7 @@ Antimicrob Agents Chemother
 IncP Plasmid Carrying Colistin Resistance Gene mcr-1 in Klebsiella pneumoniae from Hospital Sewage
 Feifei Zhao 1 2, Yu Feng 1 2, Xiaoju Lü 1 2, Alan McNally 3, Zhiyong Zong 4 2 5
 https://aac.asm.org/content/61/2/e02229-16.long
-https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC5278755/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC5278755/
 
 The backbone of pMCR_1511 was highly similar (99% identity) to that of plasmid pHNFP671 (GenBank accession number KP324830), which was an IncP plasmid in E. coli isolate FP671 from Guangzhou, China but did not carry mcr-1. IncP-1 plasmid has six assigned clades, i.e., α, β, γ, δ, ε, and ζ, among which β clade has two subclades (β1 and β2) (24). To determine which clade pMCR_1511 belonged to, the sequences of 30 genes belonging to the IncP-1 backbone were retrieved from pMCR_1511, were concatenated and were then aligned to the counterparts of one representative plasmid of each clade, including the β1 and β2 subclades, as described previously (25). Phylogenetic analysis of the IncP-1 plasmid backbone revealed that pMCR_1511 and pHNFP671 belonged to a new IncP-1 clade (see Fig. S1 in the supplemental material).
 
@@ -2261,9 +2316,6 @@ Genetic structure of IncP plasmid pMCR_1511 carrying mcr-1 and comparison with I
 
 It is known that ISApl1 generates 2-bp direct target repeats (DR) upon insertion (26) (https://www-is.biotoul.fr/scripts/ficheIS.php?name=ISApl1). The 2-bp flanking sequences of the region bracketed by the two copies of ISApl1 were identical (AC) (Fig. 2). 
 
-
-![](https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC5278755/bin/zac0021758990002.jpg)
-https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC5278755/figure/F2/
 FIG 2
 Genetic context of mcr-1 on pMCR_1511. 
 
@@ -2281,9 +2333,9 @@ Reference
 
 https://www.ncbi.nlm.nih.gov/nuccore/KX377410
 ```
-LOCUS       KX377410               57278 bp    DNA     circular BCT 06-APR-2020
-DEFINITION  Klebsiella pneumoniae strain WCHKP1511 plasmid pMCR_1511, complete
+Klebsiella pneumoniae strain WCHKP1511 plasmid pMCR_1511, complete sequence
 
+LOCUS       KX377410               57278 bp    DNA     circular BCT 06-APR-2020
 
      CDS             complement(22557..25166)
                      /gene="traI"
@@ -2291,7 +2343,6 @@ DEFINITION  Klebsiella pneumoniae strain WCHKP1511 plasmid pMCR_1511, complete
                      /note="pMCR_1511_00031"
                      /product="TraI"
                      /protein_id="APB02205.1"
-
 
      CDS             complement(39191..40069)
                      /gene="trfA"
