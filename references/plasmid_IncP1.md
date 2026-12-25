@@ -1958,14 +1958,30 @@ Other plasmids showed different mcr-1 transposons, including ISApl1-mcr-1-PAP2, 
 plasmid
 https://www.ncbi.nlm.nih.gov/nuccore/AP021897
 ```
+Escherichia coli 2018.02.02CC plasmid p2018_02_02CC DNA, complete genome
+
 LOCUS       AP021897               47676 bp    DNA     circular BCT 19-JUN-2020
-DEFINITION  Escherichia coli 2018.02.02CC plasmid p2018_02_02CC DNA, complete
-            genome.
 
                      /country="Viet Nam"
                      /collection_date="2018-02"
 
+     CDS             complement(1113..3140)
+                     /gene="topB"
+                     /product="DNA topoisomerase 3"
+                     /protein_id="BBP41269.1"
+
+     CDS             complement(3810..4343)
+                     /gene="traF"
+                     /product="peptidase S26"
+                     /protein_id="BBP41272.1"
+
+     CDS             complement(4340..6286)
+                     /product="conjugal transfer protein TraG"
+                     /protein_id="BBP41273.1"
+
 ```
+`tra` 遺伝子はほぼ欠落（`traF`・`TraG` の2個のみ）。N末端側が欠失した `traC` 類似配列あり
+
 
 chromosome
 https://www.ncbi.nlm.nih.gov/nuccore/AP021896
